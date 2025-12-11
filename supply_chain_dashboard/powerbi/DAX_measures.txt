@@ -1,0 +1,18 @@
+Recommended DAX Measures (copy into Power BI)
+
+-- Days of Inventory on Hand (DOH)
+DOH = DIVIDE(SUM(inventory[on_hand]), 
+             AVERAGEX(VALUES(orders[order_date]), SUM(orders[quantity])), 
+             BLANK())
+
+-- Inventory Turnover Ratio (year)
+Inventory Turnover = 
+VAR AnnualCOGS = SUMX(inventory, inventory[unit_cost] *  ( /* replace with annual sales qty per SKU */ 1))
+VAR AvgInventory = AVERAGE(inventory[on_hand] * inventory[unit_cost])
+RETURN DIVIDE(AnnualCOGS, AvgInventory)
+
+-- Reorder Needed count
+Reorder Count = CALCULATE(COUNTROWS('vw_inventory_health'), 'vw_inventory_health'[reorder_needed] = 1)
+
+-- Supplier On-Time Delivery (average)
+Supplier OTD % = AVERAGE(suppliers[on_time_delivery_pct])

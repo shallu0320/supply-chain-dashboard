@@ -1,0 +1,4 @@
+supplier_id,supplier_name,lead_time_mean_days,on_time_delivery_pct,defect_rate_pct
+1,Alpha Suppliers,8,95.0,0.5
+2,Beta Logistics,12,87.5,1.2
+3,Gamma Manufacturing,20,78.0,2.0

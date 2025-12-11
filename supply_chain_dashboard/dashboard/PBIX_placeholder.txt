@@ -1,0 +1,1 @@
+Power BI .pbix files cannot be auto-generated here. Create a new Power BI report and follow instructions in ../powerbi/PowerBI_instructions.md

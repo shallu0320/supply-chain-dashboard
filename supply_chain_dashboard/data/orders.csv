@@ -1,0 +1,5 @@
+order_id,order_date,sku,quantity,supplier_id,status
+1001,2025-10-01,SKU001,200,1,delivered
+1002,2025-10-05,SKU002,100,2,delivered
+1003,2025-11-15,SKU004,300,3,pending
+1004,2025-11-20,SKU003,150,1,delivered

@@ -1,0 +1,5 @@
+sku,sku_name,warehouse,on_hand,reorder_point,lead_time_days,unit_cost
+SKU001,Widget A,WH1,120,50,7,10.5
+SKU002,Widget B,WH1,15,40,10,8.0
+SKU003,Gadget C,WH2,500,200,14,4.25
+SKU004,Gadget D,WH2,0,30,21,6.75
